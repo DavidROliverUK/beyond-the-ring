@@ -41,7 +41,7 @@ let opener: HTMLElement | null = null; // what had focus before, so it gets it b
 let cameFrom: Entity | null = null; // the story place the reader followed a 'based on' link from
 let sourcesOpen = false;            // the 'Data and sources' view (E2.5.b) is showing instead of an entity
 export const isOpen = () => current !== null || sourcesOpen;
-const CREDITS_URL = 'https://github.com/DavidROliverBA/beyond-the-ring/blob/main/CREDITS.md';
+const CREDITS_URL = 'https://github.com/DavidROliverUK/beyond-the-ring/blob/main/CREDITS.md';
 
 export function open(e: Entity, from: Entity | null = null) {
   current = e; sourcesOpen = false;
